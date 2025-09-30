@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif
+}
+
+a {
+    text-decoration: none;
+}
+
+header{
+    width: 548px;
+    height: 111px;
+    background-color: #FFF7ED;
+    display: flex;
+    padding: 26px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.logo{
+    text-decoration: none;
+    font-weight: 900;
+    color: #000000;
+    size: 1.5rem;
+    text-decoration-line: none;
+}
+
+nav > a{
+    color: #4D4D4D;
+    font-weight: 600;
+}
+
+nav{
+    display: flex;
+    gap: 10px;
+}
+
+.home{
+    width: 548px;
+    height: 386px;
+    background-image: linear-gradient(#00000075, #00000075), url(./assets/home.png);
+    background-position: center;
+    background-size: cover;
+    margin: 0 auto;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home > h1{
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 0.6rem;
+    
+}
+
+.home > h3{
+    color: #FFFFFF;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.home .find-btn{
+    background-color: #FF8C38;
+    display: block;
+    width: 100%;
+    height: 50px;
+    color: #FFFFFF;
+    font-family: "Inter", sans-serif;
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    
+}
+
+.about{
+    width: 548px;
+    margin: 0 auto;
+    
+}
+
+.about-img{
+    width: 100%;
+    height: 233px;
+    background-image: url(./assets/about.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.about-content{
+    padding: 26px;
+}
+
+.about-content > h1{
+    font-size: 2rem;
+    color: #161616;
+    font-weight: 700;
+}
+
+.about-content > p{
+    color: #161616;
+    line-height: 1.45;
+    font-weight: 500;
+}
+
+.about-content > p > span{
+    display: block;
+    margin-top: 1.45rem;
+}
+
+.explore-container{
+    background-color: #FFCC8D;
+    width: 100%;
+    padding: 46px;
+    height: fit-content;
+    border-radius: 5px;
+}
+
+.explore-container > h3{
+    margin: 0;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.explore-container > button{
+    padding: 12px 22px;
+    border: none;
+    color: #FFFFFF;
+    font-weight: 700;
+    background-color: #161616;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+footer{
+    margin: 0 auto;
+    width: 548px;
+    height: 75px;
+    background-color: #252525;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #AAAAAA;
+    font-weight: 500;
+}
+
